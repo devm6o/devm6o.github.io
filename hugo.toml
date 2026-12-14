@@ -1,13 +1,16 @@
-baseURL = 'https://devm6o.github.io'
-languageCode = 'en-us'
-title = 'm6o personal blog'
+baseURL = "https://devm6o.github.io"
+locale = "en-us"
+title = "m6o personal blog"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [params]
-  description = 'm6o personal blog'
+  description = "m6o personal blog"
 
 [caches]
   [caches.images]
-    dir = ':cacheDir/images'
+    dir = ":cacheDir/images"
 
 [module]
   [[module.imports]]
