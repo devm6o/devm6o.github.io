@@ -1,7 +1,6 @@
 baseURL = 'https://devm6o.github.io'
 languageCode = 'en-us'
 title = 'm6o personal blog'
-theme = 'beaute'
 
 [params]
   description = 'm6o personal blog'
@@ -9,3 +8,25 @@ theme = 'beaute'
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[module]
+  [[module.imports]]
+    path = "beaute"
+    [[module.imports.mounts]]
+      source = "layouts"
+      target = "layouts"
+    [[module.imports.mounts]]
+      source = "static"
+      target = "static"
+    [[module.imports.mounts]]
+      source = "assets"
+      target = "assets"
+    [[module.imports.mounts]]
+      source = "i18n"
+      target = "i18n"
+    [[module.imports.mounts]]
+      source = "data"
+      target = "data"
+    [[module.imports.mounts]]
+      source = "archetypes"
+      target = "archetypes"
